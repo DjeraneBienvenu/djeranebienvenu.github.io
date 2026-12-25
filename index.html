@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Djerane Bienvenu — Portfolio Informatique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'sans-serif'] },
+          colors: {
+            nuit: '#0b1120',
+            ardoise: '#131d33',
+            acier: '#38bdf8',
+            brume: '#94a3b8'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-nuit text-slate-100 font-sans antialiased">
+
+  <!-- Header -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-nuit/90 backdrop-blur border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#accueil" class="font-bold tracking-wider text-lg text-white">
+        DJERANE <span class="text-acier">B.</span>
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm text-brume">
+        <a href="#accueil" class="hover:text-white transition">Accueil</a>
+        <a href="#apropos" class="hover:text-white transition">À propos</a>
+        <a href="#cv" class="hover:text-white transition">CV</a>
+        <a href="#portfolio" class="hover:text-white transition">Portfolio</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+      <a href="tel:0780463249" class="text-sm font-medium text-acier hover:underline">
+        07 80 46 32 49
+      </a>
+    </div>
+  </header>
+
+  <!-- Accueil -->
+  <section id="accueil" class="pt-32 pb-20 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+    <div class="flex-1 space-y-6">
+      <span class="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-widest rounded-full bg-acier/10 text-acier border border-acier/20">
+        Recherche de stage — 3 mois
+      </span>
+      <h1 class="text-4xl md:text-6xl font-bold leading-tight text-white">
+        Djerane <span class="text-acier">Bienvenu</span>
+      </h1>
+      <p class="text-lg text-brume max-w-xl leading-relaxed">
+        Étudiant en informatique à l'UFR STGI (Montbéliard), passionné par le développement web, les systèmes, réseaux et l'algorithmique.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="#portfolio" class="px-6 py-3 rounded-lg bg-acier text-nuit font-semibold hover:bg-sky-300 transition">
+          Voir mes projets
+        </a>
+        <a href="https://github.com/Assingardb" target="_blank" rel="noopener" class="px-6 py-3 rounded-lg border border-slate-700 hover:border-acier text-white font-medium transition">
+          GitHub (@Assingardb)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="apropos" class="py-16 px-6 bg-ardoise/60 border-y border-slate-800/80">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 items-start">
+      <div class="md:col-span-2 space-y-4">
+        <h2 class="text-2xl font-bold text-white">À propos</h2>
+        <p class="text-brume leading-relaxed">
+          Basé à Montbéliard (France) et titulaire du permis B, j'ai acquis une solide rigueur à travers mes expériences chez <strong class="text-white">OXFAM</strong>, <strong class="text-white">Moov Africa</strong> et lors du recensement national <strong class="text-white">RGPH3</strong>. Aujourd'hui, je mets cette polyvalence au service de mes études en informatique et de mes projets techniques.
+        </p>
+      </div>
+      <div class="bg-nuit p-6 rounded-xl border border-slate-800 space-y-2 text-sm">
+        <p><span class="text-brume">Localisation :</span> Montbéliard, France</p>
+        <p><span class="text-brume">Mobilité :</span> Permis B</p>
+        <p><span class="text-brume">Site web :</span> <a href="https://rtvisionnaire.com" target="_blank" class="text-acier hover:underline">rtvisionnaire.com</a></p>
+        <p><span class="text-brume">GitHub :</span> <a href="https://github.com/Assingardb" target="_blank" class="text-acier hover:underline">github.com/Assingardb</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV -->
+  <section id="cv" class="py-20 px-6 max-w-6xl mx-auto space-y-12">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <h2 class="text-2xl font-bold text-white">Parcours & Compétences</h2>
+        <p class="text-brume text-sm mt-1">Formation, expériences et socle technique.</p>
+      </div>
+      <button onclick="window.print()" class="self-start px-4 py-2 text-sm rounded-lg border border-slate-700 hover:border-acier text-white transition">
+        Imprimer / Enregistrer en PDF
+      </button>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-ardoise p-6 rounded-xl border border-slate-800 space-y-3">
+        <h3 class="font-semibold text-acier">Compétences techniques</h3>
+        <ul class="text-sm text-brume space-y-1.5">
+          <li>• Web : HTML, CSS, JavaScript, PHP</li>
+          <li>• Programmation : C++, Python</li>
+          <li>• Bases de données : SQL</li>
+          <li>• Systèmes & Outils : Git, GitHub, Virtualisation, SRS</li>
+          <li>• Bureautique & Modélisation</li>
+        </ul>
+      </div>
+
+      <div class="bg-ardoise p-6 rounded-xl border border-slate-800 space-y-3">
+        <h3 class="font-semibold text-acier">Formation</h3>
+        <ul class="text-sm text-brume space-y-2">
+          <li><strong class="text-white">UFR STGI — Montbéliard</strong><br/>Licence Informatique (Licence 2)</li>
+          <li><strong class="text-white">ESGIS — Lomé</strong><br/>Parcours Informatique</li>
+          <li><strong class="text-white">Baccalauréat Série D</strong></li>
+        </ul>
+      </div>
+
+      <div class="bg-ardoise p-6 rounded-xl border border-slate-800 space-y-3">
+        <h3 class="font-semibold text-acier">Langues & Atouts</h3>
+        <ul class="text-sm text-brume space-y-1.5">
+          <li>• Français (DELF 72/100)</li>
+          <li>• Anglais (technique & courant)</li>
+          <li>• Arabe</li>
+          <li>• Esprit d'équipe, rigueur, adaptabilité</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="font-semibold text-white mb-4">Expériences</h3>
+      <ol id="exp" class="grid md:grid-cols-3 gap-4"></ol>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-20 px-6 bg-ardoise/60 border-y border-slate-800/80">
+    <div class="max-w-6xl mx-auto space-y-8">
+      <div>
+        <h2 class="text-2xl font-bold text-white">Portfolio & Projets universitaires</h2>
+        <p class="text-brume text-sm mt-1">Réalisations web et principaux modules d'informatique.</p>
+      </div>
+      <div id="projets" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 max-w-6xl mx-auto text-center space-y-6">
+    <h2 class="text-2xl font-bold text-white">Contact</h2>
+    <p class="text-brume max-w-lg mx-auto text-sm">
+      Disponible pour un stage de 3 mois en informatique. N'hésitez pas à me contacter par e-mail, téléphone ou WhatsApp.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 text-sm">
+      <a href="mailto:bienvenu.djerane@edu.umlp.fr" class="px-5 py-3 rounded-lg bg-ardoise border border-slate-700 hover:border-acier transition">
+        bienvenu.djerane@edu.umlp.fr
+      </a>
+      <a href="tel:0780463249" class="px-5 py-3 rounded-lg bg-ardoise border border-slate-700 hover:border-acier transition">
+        07 80 46 32 49
+      </a>
+      <a href="https://wa.me/33780463249" target="_blank" rel="noopener" class="px-5 py-3 rounded-lg bg-acier text-nuit font-semibold hover:bg-sky-300 transition">
+        WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <footer class="py-8 text-center text-xs text-brume border-t border-slate-800">
+    © 2026 Djerane Bienvenu — Montbéliard, France
+  </footer>
+
+  <script>
+    const experiences = [
+      { titre: "OXFAM", desc: "Engagement et expérience terrain dans un contexte structuré et collaboratif." },
+      { titre: "Moov Africa", desc: "Expérience en entreprise dans le secteur des télécommunications." },
+      { titre: "RGPH3", desc: "Participation au recensement général de la population et de l'habitat (collecte et rigueur des données)." }
+    ];
+
+    const projets = [
+      {
+        titre: "rtvisionnaire.com",
+        tag: "Site Web",
+        desc: "Conception, intégration et mise en ligne du site rtvisionnaire.com.",
+        lien: "https://rtvisionnaire.com"
+      },
+      {
+        titre: "Projet Intégrateur",
+        tag: "Projet Univ.",
+        desc: "Projet de synthèse en informatique mobilisant conception, développement et travail en équipe.",
+        lien: "https://github.com/Assingardb"
+      },
+      {
+        titre: "Algorithmique fonctionnelle & Structures de données",
+        tag: "Algorithmique",
+        desc: "Récursivité, structures de données et résolution de problèmes algorithmiques.",
+        lien: "https://github.com/Assingardb"
+      },
+      {
+        titre: "Systèmes, réseaux et sécurité (SRS)",
+        tag: "Systèmes & Réseaux",
+        desc: "Virtualisation, administration système, notions réseaux et bonnes pratiques de sécurité.",
+        lien: "https://github.com/Assingardb"
+      },
+      {
+        titre: "Image Numérique & Apprentissage",
+        tag: "Image & IA",
+        desc: "Manipulation d'images numériques, outils dédiés et introduction à l'apprentissage automatique.",
+        lien: "https://github.com/Assingardb"
+      },
+      {
+        titre: "Modélisation & Théorie des langages",
+        tag: "Conception",
+        desc: "Modélisation conceptuelle, automates, grammaires et analyse formelle.",
+        lien: "https://github.com/Assingardb"
+      }
+    ];
+
+    const expEl = document.getElementById('exp');
+    experiences.forEach(e => {
+      expEl.innerHTML += `
+        <li class="bg-ardoise p-5 rounded-xl border border-slate-800">
+          <h4 class="font-semibold text-white">${e.titre}</h4>
+          <p class="text-xs text-brume mt-2 leading-relaxed">${e.desc}</p>
+        </li>`;
+    });
+
+    const projetsEl = document.getElementById('projets');
+    projets.forEach(p => {
+      projetsEl.innerHTML += `
+        <article class="bg-nuit p-6 rounded-xl border border-slate-800 flex flex-col justify-between gap-4 hover:border-acier/60 transition">
+          <div class="space-y-2">
+            <span class="text-xs font-medium text-acier">${p.tag}</span>
+            <h3 class="font-semibold text-white">${p.titre}</h3>
+            <p class="text-sm text-brume leading-relaxed">${p.desc}</p>
+          </div>
+          <a href="${p.lien}" target="_blank" rel="noopener" class="text-xs font-semibold text-acier hover:underline">
+            Voir le lien →
+          </a>
+        </article>`;
+    });
+  </script>
+</body>
+</html>
+
